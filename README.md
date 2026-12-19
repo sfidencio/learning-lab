@@ -10,32 +10,36 @@ Este repositório contém meus estudos, práticas e experimentações durante mi
 
 Documentar e organizar meu processo de aprendizado, criando um histórico tangível da minha evolução como desenvolvedor.
 
-## 🛠️ Tecnologias Exploradas
-
-- **Em breve**
-
 ## 📁 Estrutura
 
-- **Em breve**
+| Nº | Pasta | O que tem |
+|---|---|---|
+| 1 | [`alura/`](./alura/) | Uma pasta por carreira e uma subpasta por curso |
+| 2 | [`experimentos/`](./experimentos/) | Código avulso, fora de cursos |
+| 3 | [`materiais/`](./materiais/) | PDFs e roadmaps de apoio |
+| 4 | [`docs/`](./docs/) | Site do portfólio no [GitHub Pages](https://sfidencio.github.io/learning-lab/) |
+| 5 | [`_modelo-curso.md`](./_modelo-curso.md) | Modelo de README para cada curso |
 
-## 🚀 Como Usar
+## 🎓 Carreiras
 
-Cada pasta contém:
-- **README.md** - Contexto e aprendizados
-- **Código fonte** - Implementações práticas
-- **Anotações** - Conceitos importantes
+| Nº | Carreira | Situação |
+|---|---|---|
+| 1 | [Desenvolvimento Back-end Java](./alura/desenvolvimento-backend-java/) | Em andamento |
+| 2 | [Arquitetura de Soluções com IA](./alura/arquitetura-solucoes-ia/) | Próxima |
+| 3 | [Engenharia de Software com IA](./alura/engenharia-software-ia/) | Planejada |
 
-Sinta-se livre para explorar, clonar e usar como referência!
+## 🧭 Como estudo
 
-## 📈 Evolução
-
-Este é um repositório vivo, constantemente atualizado com novos aprendizados e experimentações.
+- **Tema que já domino:** assisto acelerado e faço só os desafios.
+- **Tema novo:** reproduzo o código e registro no README do curso o que aprendi.
+- **Cada curso** tem um README com: o que aprendi, o que pulei e onde está o código.
 
 ## 🔗 Projetos Principais
 
-Para projetos completos e mais elaborados, confira meus outros repositórios:
+Projetos completos ficam em repositórios próprios:
 
-- [Em breve] - Projetos destacados virão aqui
+- [fotofaxina](https://github.com/sfidencio/fotofaxina) — app desktop em Python que organiza fotos com IA local
+- [archived-courses](https://github.com/sfidencio/archived-courses) — cursos antigos (Alura e Udemy), somente leitura
 
 ## 🔗 Links Importantes
 

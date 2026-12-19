@@ -1,0 +1,14 @@
+# Build
+target/
+*.class
+out/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/diff/
+
+# Sistema
+.DS_Store
+Thumbs.db
