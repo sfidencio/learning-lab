@@ -8,10 +8,25 @@
 
 ## Cursos
 
-| Nº | Pasta | Assunto | Situação |
+### Nível 1: aplicações web com Java e Spring
+
+| Nº | Curso | Situação | Código |
 |---|---|---|---|
-| 1 | [`html-css/portifolio/`](./html-css/portifolio/) | HTML e CSS: portfólio pessoal | Concluído |
-| 2 | [`java/basic-study-java/`](./java/basic-study-java/) | Fundamentos de Java | Em andamento |
+| 1 | HTML e CSS: portfólio pessoal | Concluído | [`01-html-css-portfolio/`](./nivel-1/01-html-css-portfolio/) |
+| 2 | Fundamentos de Java | Em andamento | [`02-java-fundamentos/`](./nivel-1/02-java-fundamentos/) |
+
+### Nível 2: APIs seguras, microsserviços e CI/CD
+
+Não iniciado. Pasta: [`nivel-2/`](./nivel-2/)
+
+### Nível 3: sistemas reativos, observabilidade e arquitetura avançada
+
+Não iniciado. Pasta: [`nivel-3/`](./nivel-3/)
+
+## Regras
+
+- Uma pasta por curso, dentro do nível, numerada na ordem em que eu fizer.
+- Curso pulado não ganha pasta: só uma linha na tabela, com a situação "Pulado (já sabia)".
 
 ## Como estudo
 

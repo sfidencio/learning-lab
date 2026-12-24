@@ -7,7 +7,7 @@ build/
 # IDE
 .idea/
 *.iml
-.vscode/diff/
+**/.vscode/diff/
 
 # Sistema
 .DS_Store
