@@ -15,10 +15,11 @@ Documentar e organizar meu processo de aprendizado, criando um histórico tangí
 | Nº | Pasta | O que tem |
 |---|---|---|
 | 1 | [`alura/`](./alura/) | Uma pasta por carreira e uma subpasta por curso |
-| 2 | [`experimentos/`](./experimentos/) | Código avulso, fora de cursos |
-| 3 | [`materiais/`](./materiais/) | PDFs e roadmaps de apoio |
-| 4 | [`docs/`](./docs/) | Site do portfólio no [GitHub Pages](https://sfidencio.github.io/learning-lab/) |
-| 5 | [`_modelo-curso.md`](./_modelo-curso.md) | Modelo de README para cada curso |
+| 2 | [`fundamentos/`](./fundamentos/) | Exercícios de SO, redes e algoritmos |
+| 3 | [`experimentos/`](./experimentos/) | Código avulso, fora de cursos |
+| 4 | [`materiais/`](./materiais/) | PDFs e roadmaps de apoio |
+| 5 | [`docs/`](./docs/) | Site do portfólio no [GitHub Pages](https://sfidencio.github.io/learning-lab/) |
+| 6 | [`_modelo-curso.md`](./_modelo-curso.md) | Modelo de README para cada curso |
 
 ## 🎓 Carreiras
 

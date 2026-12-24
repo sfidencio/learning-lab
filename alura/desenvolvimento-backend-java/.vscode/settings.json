@@ -1,4 +1,5 @@
 {
     "WhiteSource Advise.Diff.BaseBranch": "master",
-    "java.format.settings.url": "eclipse-formatter.xml"
+    "java.format.settings.url": "eclipse-formatter.xml",
+    "maven.view": "hierarchical"
 }

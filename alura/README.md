@@ -1,6 +1,6 @@
 # Carreiras na Alura
 
-Uma pasta por carreira, uma subpasta por curso. Cada curso tem um README feito a partir do [modelo](../_modelo-curso.md).
+Uma pasta por carreira e uma subpasta por curso. Na carreira de Java, os cursos ficam separados por nível. Cada curso tem um README feito a partir do [modelo](../_modelo-curso.md).
 
 | Nº | Carreira | Situação |
 |---|---|---|
